@@ -3,8 +3,8 @@
 
 **Team Members:** Vaishnavi Koduri, Nurik Najmiddinov, Gunnar Heiert  
 **Advisor:** Dr. Yu Zhao  
-**Version:** 1.0 – Team-Approved Draft  
-**Date:** November 27, 2026  
+**Version:** 1.1 – Team-Approved Draft  
+**Date:** November 29, 2026  
 **Requirements Baseline:** Requirements Document v1.0  
 **Status:** Team Approved; Advisor Review Pending
 
@@ -19,6 +19,7 @@
 | 0.1 | November 27, 2026 | CareFlow Team | Initial technical specification based on D0, D1, and the initial requirements draft. |
 | 0.2 | November 27, 2026 | CareFlow Team | Updated using D2 and the Requirements Document. Added detailed role behavior, interfaces, upload rules, endpoint behavior, and D2 edge cases. |
 | 1.0 | November 27, 2026 | CareFlow Team | Team-approved technical baseline. All three listed team members confirmed that they were comfortable with the proposed technical decisions. Advisor review remains pending. |
+| 1.1 | November 29, 2026 | CareFlow Team | Linked the D2 figure files in Design_Diagrams; tied each technology choice to REQ, NFR, or CON IDs; added the User entity to the C5 data model; confirmed that only the Data Manager role can upload CSV files (D2 Figures 2 and 3 updated to match). |
 
 ### 1.2 Purpose
 
@@ -64,11 +65,12 @@ The following existing diagrams should be referenced rather than recreated:
 | D0 Block Diagram | `Design_Diagrams/D0_Block_Diagram.png` | Shows the seven system components and their interfaces. |
 | D0 Data Flow | `Design_Diagrams/D0_Data_Flow.png` | Shows how information moves through the system. |
 | D1 Entity Relationship Diagram | `Design_Diagrams/D1_ERD_1.png` | Shows the relational database entities and relationships. |
-| D2 Overall Architecture | Figure 1 in D2 | Shows the overall architecture and numbered interfaces. |
-| D2 Dashboard Mockup | Figure 2 in D2 | Shows the proposed dashboard layout. |
-| D2 Authentication Flow | Figure 3 in D2 | Shows login, JWT verification, and authorization. |
-| D2 CSV Upload Flow | Figure 4 in D2 | Shows CSV validation, transaction handling, and forecast triggering. |
-| D2 Forecast State Machine | Figure 5 in D2 | Shows QUEUED, RUNNING, SUCCESS, and FAILED states. |
+| D2 Figure 1 – Overall Architecture | `Design_Diagrams/Figure1_System_Architecture.png` | Shows the overall architecture and numbered interfaces. |
+| D2 Figure 2 – Dashboard Mockup | `Design_Diagrams/Figure2_Dashboard_Mockup.png` | Shows the proposed dashboard layout. |
+| D2 Figure 3 – Authentication Flow | `Design_Diagrams/Figure3_Authentication_RBAC_Flow.png` | Shows login, JWT verification, authorization, and the role-access matrix. |
+| D2 Figure 4 – CSV Upload Flow | `Design_Diagrams/Figure4_CSV_Ingestion_Error_Flow.png` | Shows CSV validation, transaction handling, and forecast triggering. |
+| D2 Figure 5 – Forecast State Machine | `Design_Diagrams/Figure5_ForecastRun_State_Machine.png` | Shows QUEUED, RUNNING, SUCCESS, and FAILED states. |
+| D2 Figure 6 – Component Interaction | `Design_Diagrams/Figure6_Component_Interaction_Data_Ownership.png` | Shows component interactions and data ownership. |
 
 The D2 document is maintained as a separate design artifact in the CareFlow repository.
 
@@ -357,7 +359,7 @@ A forecasting failure does not undo a successful database import.
 
 **Purpose:** C5 provides persistent relational storage for operational observations, user accounts, forecast results, and planning information.
 
-The seven entities established in D1 are:
+The seven entities established in D1, plus the User entity required by C3, are:
 
 | Entity | Key Attributes | Purpose |
 |---|---|---|
@@ -368,6 +370,7 @@ The seven entities established in D1 are:
 | PlanningSetting | setting_id (PK), department_id (FK), capacity_threshold_pct, patients_per_staff, updated_at | Stores department-level planning assumptions. |
 | StaffingEstimate | estimate_id (PK), run_id (FK), department_id (FK), target_date, required_staff, available_staff, staffing_gap | Stores staffing calculations. |
 | PlanningFlag | flag_id (PK), run_id (FK), department_id (FK), target_date, flag_type, severity, threshold_used, message | Stores capacity and staffing warnings. |
+| User | user_id (PK), email (unique), password_hash, role, active | Stores CareFlow accounts read by C3 through I13 (REQ-01, NFR-04). Added in v1.1; the D1 ERD will be updated to show it. |
 
 **Relationships:**
 
@@ -714,23 +717,23 @@ The endpoint-to-role mapping follows the team-approved working D2 role-access ma
 
 The following table records the technologies selected or named in the CareFlow design.
 
-| Layer | Technology | Purpose and Justification |
-|---|---|---|
-| Frontend framework | React | Provides reusable dashboard components and interactive filters. |
-| Frontend language | TypeScript | Provides typed frontend code and API interactions. |
-| Visualization | Plotly.js | Displays admissions, occupancy, and department comparisons. |
-| Backend language | Python | Supports the API, data processing, ingestion, and forecasting workflow. |
-| Backend framework | FastAPI | Provides REST endpoints and request validation. |
-| Authentication | Signed JWT | Supports token-based authentication with a 60-minute expiration. |
-| Database | PostgreSQL | Provides relational storage, transactions, keys, and constraints. |
-| ORM/data access | SQLAlchemy | Provides structured Python database access. |
-| Schema migrations | Alembic | Supports repeatable database schema changes. |
-| Data processing | pandas and NumPy | Supports CSV parsing, cleaning, and numerical processing. |
-| Forecasting | scikit-learn and XGBoost | Supports forecasting-model development and evaluation. |
-| Request validation | Pydantic | Supports typed request and data validation. |
-| Containerization | Docker | Provides a consistent application environment. |
-| CI/CD | GitHub Actions | Supports automated checks and deployment workflows. |
-| Hosting | Microsoft Azure for Students | Provides the initial student-budget hosting environment. |
+| Layer | Technology | Purpose and Justification | Traces to |
+|---|---|---|---|
+| Frontend framework | React | Provides reusable dashboard components and interactive filters. | REQ-06, REQ-07, NFR-05 |
+| Frontend language | TypeScript | Provides typed frontend code and typed API calls over I2. | REQ-03, REQ-08 |
+| Visualization | Plotly.js | Displays admissions, occupancy, and department comparisons with table alternatives. | REQ-06, REQ-08, NFR-05 |
+| Backend language | Python | Supports the API, data processing, ingestion, and forecasting in one free language. | REQ-02, REQ-04, CON-01 |
+| Backend framework | FastAPI | Provides REST endpoints and request validation. | REQ-01, REQ-03, NFR-01, NFR-04 |
+| Authentication | Signed JWT | Supports token-based authentication with a 60-minute expiration. | NFR-04, CON-04 |
+| Database | PostgreSQL | Provides relational storage, transactions, keys, and constraints. | NFR-07, NFR-01, CON-01 |
+| ORM/data access | SQLAlchemy | Provides structured Python database access and transactions. | NFR-07 |
+| Schema migrations | Alembic | Supports repeatable database schema changes across environments. | NFR-07, NFR-09 |
+| Data processing | pandas and NumPy | Supports CSV parsing, cleaning, and numerical processing. | REQ-02, REQ-03, NFR-03 |
+| Forecasting | scikit-learn and XGBoost | Supports forecasting-model development and evaluation against a baseline. | REQ-04, NFR-02, CON-06 |
+| Request validation | Pydantic | Supports typed request and data validation. | REQ-02, REQ-03, NFR-04 |
+| Containerization | Docker | Provides a consistent application environment. | NFR-09 |
+| CI/CD | GitHub Actions | Supports automated checks, deployment, and encrypted secrets. | NFR-09, CON-05 |
+| Hosting | Microsoft Azure for Students | Provides the initial student-budget hosting environment. | CON-01, NFR-09 |
 
 ### 7.1 Technology Selection Rationale
 
@@ -740,7 +743,7 @@ React and TypeScript support the interactive dashboard. FastAPI and Python allow
 
 PostgreSQL provides relational integrity and transactional behavior. Docker provides a consistent application environment, while Azure for Students supports deployment within the project's available budget.
 
-The design names these technologies but the supplied repository ZIP did not contain dependency manifests or lockfiles. Therefore, exact package versions must be copied from the actual implementation manifests when they are available. No package versions are invented in this specification.
+Exact package versions will be pinned in `requirements.txt` and `package.json` when implementation begins (Assignment 8, tasks T1 to T3). No package versions are fixed in this specification.
 
 ## 8. Constraints and Technical Consequences
 
@@ -903,7 +906,7 @@ If implementation or team review identifies a requirement without an adequate de
 ## 11. Team and Advisor Review Record
 
 **Requirements baseline:** Requirements Document v1.0  
-**Technical Specification version:** 1.0  
+**Technical Specification version:** 1.1  
 **Team review status:** Approved  
 **Advisor review status:** Pending
 
@@ -919,6 +922,8 @@ All three listed CareFlow team members confirmed that they were comfortable with
 
 ### 11.2 Advisor Review
 
+Not yet completed. The review date, the topics discussed, and the resulting changes will be recorded here, and in the version history, after the review with Dr. Yu Zhao.
+
 
 ## 12. Conclusion
 
@@ -927,7 +932,3 @@ The Technical Specification defines the architecture and technical behavior of C
 Together with D0, D1, D2, and Requirements Document v1.0, this specification provides the technical baseline for implementation and verification.
 
 The team has approved the documented technical decisions as the working project baseline. Implementation, performance testing, accessibility verification, deployment validation, and advisor review remain separate activities and must be recorded according to their actual completion status.
-
----
-
-

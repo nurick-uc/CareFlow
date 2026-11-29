@@ -4,7 +4,7 @@
 
 CS5001 / CS5002 Senior Design, University of Cincinnati (2026–2027)
 
-## Team
+## 1. Team
 
 | Name | Major | Role |
 |---|---|---|
@@ -15,13 +15,13 @@ CS5001 / CS5002 Senior Design, University of Cincinnati (2026–2027)
 **Advisor:** Dr. Yu Zhao, Department of Computer Science  
 **Instructor:** Dr. Justin Zhan
 
-## About
+## 2. About
 
 CareFlow is a web application that helps hospital administrators see current operations (admissions, discharges, bed occupancy, staffing) and uses machine learning to forecast admissions and bed occupancy for the next seven days, flagging possible capacity and staffing shortages. It is an operational planning tool only; it does not make clinical or patient-level decisions. The initial implementation uses synthetic, aggregated operational data.
 
 See [Project-Description.md](Project-Description.md) for details.
 
-## Repository Contents
+## 3. Repository Contents
 
 | File | Description |
 |---|---|
@@ -30,8 +30,14 @@ See [Project-Description.md](Project-Description.md) for details.
 | [Constraints_Essay.md](Constraints_Essay.md) | Assignment 3: design constraints essay |
 | [User_Stories.md](User_Stories.md) | Assignment 4: stakeholders, user stories, use cases, acceptance criteria |
 | [Design_Diagrams/](Design_Diagrams/) | Assignments 5–7: design documents and diagrams (see below) |
+| [Requirements_Document.md](Requirements_Document.md) | Assignment 9: functional and non-functional requirements, MoSCoW priorities, constraints |
+| [Technical_Specification.md](Technical_Specification.md) | Assignment 9: architecture, interfaces, API, technology stack, traceability matrix |
 | [Tasklist.md](Tasklist.md) | Assignment 8: task list with one owner per task |
+| [Test_Plan.md](Test_Plan.md) | Assignment 10: test and validation plan, test cases, success criteria, definition of done |
 | [Planning/](Planning/) | Assignment 8: milestones, timeline, effort matrix, risk register, Gantt chart |
+| [Ethics_Statement.md](Ethics_Statement.md) | Assignment 11: privacy, security, licensing, attribution, and AI-use disclosure |
+| [NOTICE.md](NOTICE.md) | Third-party licenses and attribution |
+| [LICENSE](LICENSE) | Project license (MIT) |
 | [Bio_Nurik_Najmiddinov.md](Bio_Nurik_Najmiddinov.md) | Professional biography: Nurik Najmiddinov |
 | [Bio_Vaish_Koduri.md](Bio_Vaish_Koduri.md) | Professional biography: Vaishnavi Koduri |
 | Bio_Gunnar_Heiert.md | Professional biography: Gunnar Heiert (to be added) |
@@ -53,6 +59,12 @@ See [Project-Description.md](Project-Description.md) for details.
 | [timeline.csv](Planning/timeline.csv), [effort_matrix.csv](Planning/effort_matrix.csv) | Tables 1 and 2 as data |
 | [plan.py](Planning/plan.py) | Script that generates the planning files from one data source |
 
-## Planned Technology
+## 4. Planned Technology
 
 React + TypeScript · Python + FastAPI · PostgreSQL · scikit-learn / XGBoost · Plotly · Docker · Microsoft Azure · GitHub Actions
+
+## 5. Ethics, Responsible Use, and Attribution
+
+- [Ethics_Statement.md](Ethics_Statement.md): privacy summary, security summary, licensing summary, attribution list, and AI-use disclosure.
+- [NOTICE.md](NOTICE.md): every third-party library, dataset, and asset with its license and source.
+- CareFlow is released under the [MIT License](LICENSE). It uses only synthetic, aggregated, department-level data and stores no patient information.
