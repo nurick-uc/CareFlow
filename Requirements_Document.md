@@ -99,23 +99,23 @@ CareFlow supports hospital operations personnel who need to understand current c
 
 ### 3.1 User Stories
 
-**US-01 — Forecast Hospital Demand**
+**US-01: Forecast Hospital Demand**
 
 As a hospital administrator, I want to view predicted hospital admissions and bed occupancy for the upcoming seven days, so that I can prepare for changes in patient demand and plan hospital resources.
 
-**US-02 — Monitor Bed Availability**
+**US-02: Monitor Bed Availability**
 
 As a bed manager, I want to view current and predicted bed occupancy across hospital departments, so that I can identify departments approaching capacity and prepare for possible bed shortages.
 
-**US-03 — Estimate Staffing Requirements**
+**US-03: Estimate Staffing Requirements**
 
 As a charge nurse, I want to compare estimated staffing requirements with available staffing levels in my department, so that I can identify possible staffing shortages and inform the appropriate personnel.
 
-**US-04 — Provide Operational Data**
+**US-04: Provide Operational Data**
 
 As a hospital data manager, I want to upload and validate hospital operational data, so that CareFlow uses accurate information when generating forecasts and reports.
 
-**US-05 — Access Information Using Assistive Technology**
+**US-05: Access Information Using Assistive Technology**
 
 As a hospital staff member who uses a screen reader, I want to access operational reports and forecast information in an accessible format, so that I can independently understand information needed for my work.
 
