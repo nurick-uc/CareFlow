@@ -325,4 +325,3 @@ The November 30 revision addresses this feedback by:
 - Keeping backend authorization and its verification explicit.
 - Adding measurable acceptance conditions to the requirements.
 
----
