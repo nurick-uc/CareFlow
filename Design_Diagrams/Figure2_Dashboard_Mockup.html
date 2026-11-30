@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>CareFlow Dashboard Mockup</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1920px;height:1080px;overflow:hidden;font-family:"Segoe UI",Inter,Helvetica,Arial,sans-serif;color:#1D2B3A;background:#F4F6F9}
+header{height:66px;background:#fff;border-bottom:1px solid #DDE3EA;display:flex;align-items:center;padding:0 26px}
+.brand{display:flex;align-items:center;gap:12px;width:420px} .mark{width:34px;height:34px;border-radius:8px;background:#1F3A5F;color:#fff;display:grid;place-items:center;font-weight:700;font-size:20px}
+.brand b{font-size:22px;color:#1F3A5F} .brand span{display:block;font-size:12.5px;color:#5A6472;margin-top:1px}
+.right{margin-left:auto;display:flex;align-items:center;gap:14px;font-size:14px}
+.sel{border:1px solid #C8D1DC;border-radius:6px;padding:7px 12px;display:flex;gap:22px;background:#fff} .sel small{color:#6B7684;font-size:11px;display:block}
+.role{background:#E8EEF7;color:#1F3A5F;font-weight:600;padding:6px 12px;border-radius:14px;font-size:13px}
+.av{width:36px;height:36px;border-radius:50%;background:#1F3A5F;color:#fff;display:grid;place-items:center;font-size:16px}
+.wrap{display:flex;height:1014px}
+nav{width:232px;background:#1F3A5F;padding:18px 0;display:flex;flex-direction:column}
+nav a{display:flex;gap:12px;align-items:center;padding:13px 24px;color:#C9D6E8;text-decoration:none;font-size:15px;border-left:4px solid transparent}
+nav a.on{background:rgba(255,255,255,.1);color:#fff;font-weight:600;border-left-color:#5FB3B4} nav a i{font-style:normal;width:18px;text-align:center}
+nav .ft{margin-top:auto;padding:16px 24px;font-size:11.5px;color:#8FA3BF;line-height:1.5}
+main{flex:1;padding:18px 24px 0;display:flex;flex-direction:column;gap:14px}
+.hd{display:flex;align-items:flex-end} .hd h1{font-size:24px;color:#1F3A5F} .hd p{font-size:14px;color:#5A6472;margin-top:3px}
+.demo{margin-left:auto;background:#FFF4E0;border:1px solid #F0D3A0;color:#B26A00;font-weight:700;font-size:12px;letter-spacing:.5px;padding:6px 12px;border-radius:14px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border:1px solid #DDE3EA;border-radius:10px;padding:14px 18px}
+.kpi .t{font-size:14px;font-weight:600} .kpi .s{font-size:12px;color:#6B7684} .kpi .v{font-size:30px;font-weight:700;color:#3A4654;margin-top:6px;display:flex;align-items:center;justify-content:space-between}
+.ind{font-size:12px;font-weight:600;color:#6B7684;background:#EEF1F5;padding:4px 10px;border-radius:12px}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:16px;flex:1;min-height:0}
+.col{display:flex;flex-direction:column;gap:14px;min-height:0}
+h2{font-size:16px;color:#1F3A5F;margin-bottom:6px} .sub{font-size:12px;color:#6B7684;margin:-3px 0 8px}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ct{font-size:14px;font-weight:600} .lg{font-size:12px;color:#5A6472;display:flex;gap:14px;margin:4px 0 2px} .lg i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px}
+.note{font-size:11.5px;color:#6B7684;margin-top:2px}
+table{width:100%;border-collapse:collapse;font-size:14.5px} th{text-align:left;color:#5A6472;font-weight:600;font-size:12.5px;border-bottom:2px solid #DDE3EA;padding:8px 8px}
+td{padding:24px 8px;border-bottom:1px solid #EEF1F5;color:#3A4654}
+.chip{font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:10px;white-space:nowrap} .chip.n{background:#EEF1F5;color:#5A6472}
+.al{border:1px solid;border-left-width:5px;border-radius:8px;padding:9px 12px;margin-bottom:9px;display:flex;gap:12px;align-items:flex-start}
+.al b{font-size:13.5px} .al p{font-size:12.5px;color:#3A4654;margin-top:2px;line-height:1.35} .al .chip{margin-left:auto}
+.al.w{border-color:#F0D9B5;border-left-color:#B26A00;background:#FFF9EF} .al.w .chip{background:#FFF0D6;color:#B26A00}
+.al.r{border-color:#CFE0F2;border-left-color:#2F6DB5;background:#F4F8FD} .al.r .chip{background:#E3EEF9;color:#2F6DB5}
+.al.i{border-color:#D9DEE5;border-left-color:#5A6472;background:#F8F9FB} .al.i .chip{background:#EEF1F5;color:#5A6472}
+.drop{border:2px dashed #B8C4D2;border-radius:8px;padding:12px 14px;display:flex;align-items:center;gap:14px;background:#FAFBFD}
+.drop .ic{font-size:24px;color:#8FA3BF} .drop b{font-size:14px} .drop small{display:block;font-size:12px;color:#6B7684;margin-top:2px}
+.btn{border-radius:6px;padding:8px 14px;font-size:13px;font-weight:600;border:1px solid #1F3A5F;color:#1F3A5F;background:#fff;white-space:nowrap} .btn.p{background:#1F3A5F;color:#fff}
+.row{display:flex;gap:10px;align-items:center;margin-top:10px} .st{font-size:12.5px;color:#6B7684;margin-left:auto}
+.vs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px} .vs div{background:#F5F7FA;border-radius:6px;padding:8px 10px;font-size:12px;color:#5A6472} .vs b{display:block;font-size:17px;color:#3A4654;margin-top:2px}
+.fr{display:grid;grid-template-columns:repeat(3,1fr);gap:10px} .fr div{font-size:12px;color:#5A6472} .fr b{display:block;font-size:16px;color:#3A4654;margin-top:2px}
+.states{display:flex;gap:8px;margin-top:10px;font-size:11px;color:#6B7684;align-items:center} .states span{border:1px solid #D0D7E0;border-radius:10px;padding:2px 8px;font-weight:600;letter-spacing:.3px}
+footer{font-size:12.5px;color:#5A6472;border-top:1px solid #DDE3EA;padding:9px 0 10px;margin-top:auto}
+</style></head><body>
+<header>
+ <div class="brand"><div class="mark">+</div><div><b>CareFlow</b><span>Hospital Operations &amp; Resource Planning</span></div></div>
+ <div class="right">
+  <div class="sel"><div><small>Department</small>All Departments</div><span>▾</span></div>
+  <div class="sel"><div><small>Date range</small>Last 60 Days</div><span>▾</span></div>
+  <span class="role">Administrator</span><div class="av" aria-label="User menu">👤</div><span>▾</span>
+ </div>
+</header>
+<div class="wrap">
+<nav aria-label="Main">
+ <a class="on" href="#"><i>▦</i>Overview</a><a href="#"><i>⚙</i>Operations</a><a href="#"><i>↗</i>Forecasts</a><a href="#"><i>♟</i>Staffing</a>
+ <a href="#"><i>⚠</i>Planning Alerts</a><a href="#"><i>⇡</i>Data Upload</a><a href="#"><i>☰</i>Settings</a>
+ <div class="ft">UI mockup — not a functioning application.<br>No patient-identifiable information.</div>
+</nav>
+<main>
+ <div class="hd"><div><h1>Hospital Operations Overview</h1><p>Monitor current operations and review seven-day demand forecasts.</p></div>
+  <span class="demo">SYNTHETIC DEMO DATA</span></div>
+ <div class="kpis">
+  <div class="card kpi"><div class="t">Daily Admissions</div><div class="s">Latest reported observation</div><div class="v">—<span class="ind">– No change</span></div></div>
+  <div class="card kpi"><div class="t">Occupied Beds</div><div class="s">Current reported occupancy</div><div class="v">—<span class="ind">● Awaiting data</span></div></div>
+  <div class="card kpi"><div class="t">Bed Occupancy</div><div class="s">Occupied beds / available capacity</div><div class="v">—%<span class="ind">◔ Not calculated</span></div></div>
+  <div class="card kpi"><div class="t">Staffing Gap</div><div class="s">Estimated department-level gap</div><div class="v">—<span class="ind">● Awaiting data</span></div></div>
+ </div>
+ <div class="grid">
+  <div class="col">
+   <div class="card"><h2>Seven-Day Forecast</h2><div class="sub">Chart values are synthetic demonstration data.</div>
+    <div class="charts">
+     <div><div class="ct">Predicted Daily Admissions</div><div class="lg"><span><i style="background:#2F6DB5"></i>Forecast</span></div><svg viewBox="0 0 560 270" width="100%" role="img" aria-labelledby="a"><title id="a">Admissions seven-day forecast</title><line x1="58" x2="540" y1="212.0" y2="212.0" stroke="#E6EAF0"/><text x="50" y="216.0" text-anchor="end" font-size="12.5" fill="#5A6472">30</text><line x1="58" x2="540" y1="163.5" y2="163.5" stroke="#E6EAF0"/><text x="50" y="167.5" text-anchor="end" font-size="12.5" fill="#5A6472">40</text><line x1="58" x2="540" y1="115.0" y2="115.0" stroke="#E6EAF0"/><text x="50" y="119.0" text-anchor="end" font-size="12.5" fill="#5A6472">50</text><line x1="58" x2="540" y1="66.5" y2="66.5" stroke="#E6EAF0"/><text x="50" y="70.5" text-anchor="end" font-size="12.5" fill="#5A6472">60</text><line x1="58" x2="540" y1="18.0" y2="18.0" stroke="#E6EAF0"/><text x="50" y="22.0" text-anchor="end" font-size="12.5" fill="#5A6472">70</text><polyline points="58.0,134.4 138.33333333333331,105.3 218.66666666666666,119.85 299.0,144.1 379.3333333333333,110.15 459.6666666666667,129.55 540.0,115.0" fill="none" stroke="#2F6DB5" stroke-width="2.6"/><circle cx="58.0" cy="134.4" r="4.2" fill="white" stroke="#2F6DB5" stroke-width="2.2"/><text x="58.0" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+1</text><circle cx="138.33333333333331" cy="105.3" r="4.2" fill="white" stroke="#2F6DB5" stroke-width="2.2"/><text x="138.33333333333331" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+2</text><circle cx="218.66666666666666" cy="119.85" r="4.2" fill="white" stroke="#2F6DB5" stroke-width="2.2"/><text x="218.66666666666666" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+3</text><circle cx="299.0" cy="144.1" r="4.2" fill="white" stroke="#2F6DB5" stroke-width="2.2"/><text x="299.0" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+4</text><circle cx="379.3333333333333" cy="110.15" r="4.2" fill="white" stroke="#2F6DB5" stroke-width="2.2"/><text x="379.3333333333333" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+5</text><circle cx="459.6666666666667" cy="129.55" r="4.2" fill="white" stroke="#2F6DB5" stroke-width="2.2"/><text x="459.6666666666667" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+6</text><circle cx="540.0" cy="115.0" r="4.2" fill="white" stroke="#2F6DB5" stroke-width="2.2"/><text x="540.0" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+7</text><text x="299.0" y="258" text-anchor="middle" font-size="12" fill="#3A4654">Forecast Date</text><text x="14" y="115.0" transform="rotate(-90 14 115.0)" text-anchor="middle" font-size="12" fill="#3A4654">Admissions</text></svg></div>
+     <div><div class="ct">Predicted Bed Occupancy</div><div class="lg"><span><i style="background:#0F8B8D"></i>Forecast</span><span><i style="background:#C62828;height:2px"></i>Capacity Threshold: 90%</span></div>
+      <svg viewBox="0 0 560 270" width="100%" role="img" aria-labelledby="o"><title id="o">Occupancy (%) seven-day forecast</title><line x1="58" x2="540" y1="212.0" y2="212.0" stroke="#E6EAF0"/><text x="50" y="216.0" text-anchor="end" font-size="12.5" fill="#5A6472">60%</text><line x1="58" x2="540" y1="163.5" y2="163.5" stroke="#E6EAF0"/><text x="50" y="167.5" text-anchor="end" font-size="12.5" fill="#5A6472">70%</text><line x1="58" x2="540" y1="115.0" y2="115.0" stroke="#E6EAF0"/><text x="50" y="119.0" text-anchor="end" font-size="12.5" fill="#5A6472">80%</text><line x1="58" x2="540" y1="66.5" y2="66.5" stroke="#E6EAF0"/><text x="50" y="70.5" text-anchor="end" font-size="12.5" fill="#5A6472">90%</text><line x1="58" x2="540" y1="18.0" y2="18.0" stroke="#E6EAF0"/><text x="50" y="22.0" text-anchor="end" font-size="12.5" fill="#5A6472">100%</text><line x1="58" x2="540" y1="66.5" y2="66.5" stroke="#C62828" stroke-width="1.8" stroke-dasharray="7,5"/><rect x="358" y="46.5" width="180" height="16" fill="white"/><text x="536" y="59.5" text-anchor="end" font-size="11.5" font-weight="700" fill="#C62828">Capacity Threshold: 90%</text><polyline points="58.0,105.3 138.33333333333331,90.75 218.66666666666666,76.2 299.0,61.65 379.3333333333333,71.35 459.6666666666667,85.9 540.0,95.6" fill="none" stroke="#0F8B8D" stroke-width="2.6"/><circle cx="58.0" cy="105.3" r="4.2" fill="white" stroke="#0F8B8D" stroke-width="2.2"/><text x="58.0" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+1</text><circle cx="138.33333333333331" cy="90.75" r="4.2" fill="white" stroke="#0F8B8D" stroke-width="2.2"/><text x="138.33333333333331" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+2</text><circle cx="218.66666666666666" cy="76.2" r="4.2" fill="white" stroke="#0F8B8D" stroke-width="2.2"/><text x="218.66666666666666" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+3</text><circle cx="299.0" cy="61.65" r="4.2" fill="white" stroke="#0F8B8D" stroke-width="2.2"/><text x="299.0" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+4</text><circle cx="379.3333333333333" cy="71.35" r="4.2" fill="white" stroke="#0F8B8D" stroke-width="2.2"/><text x="379.3333333333333" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+5</text><circle cx="459.6666666666667" cy="85.9" r="4.2" fill="white" stroke="#0F8B8D" stroke-width="2.2"/><text x="459.6666666666667" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+6</text><circle cx="540.0" cy="95.6" r="4.2" fill="white" stroke="#0F8B8D" stroke-width="2.2"/><text x="540.0" y="230" text-anchor="middle" font-size="12.5" fill="#5A6472">D+7</text><text x="299.0" y="258" text-anchor="middle" font-size="12" fill="#3A4654">Forecast Date</text><text x="14" y="115.0" transform="rotate(-90 14 115.0)" text-anchor="middle" font-size="12" fill="#3A4654">Occupancy (%)</text></svg>
+      <div class="note">The 90% line is a configurable planning threshold, not a clinical limit.</div></div>
+    </div></div>
+   <div class="card" style="flex:1"><h2>Department Overview</h2>
+    <table><thead><tr><th>Department</th><th>Daily Admissions</th><th>Discharges</th><th>Occupied Beds</th><th>Bed Capacity</th><th>Staff on Shift</th><th>Predicted Occupancy</th><th>Planning Status</th></tr></thead>
+    <tbody><tr><td><b>Emergency</b></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—%</td><td><span class="chip n">Pending data</span></td></tr><tr><td><b>Medical-Surgical</b></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—%</td><td><span class="chip n">Pending data</span></td></tr><tr><td><b>ICU</b></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—%</td><td><span class="chip n">Pending data</span></td></tr></tbody></table><div class="note" style="margin-top:12px">Placeholder values. Department figures appear after a successful CSV import of synthetic, aggregated operational data.</div></div>
+  </div>
+  <div class="col">
+   <div class="card"><h2>Planning Alerts</h2><div class="sub">Examples of possible planning flags. Each appears only when its condition is met.</div>
+    <div class="al w"><div><b>Capacity Threshold Warning</b><p>Projected occupancy approaches or exceeds the configured capacity threshold.</p></div><span class="chip">Warning</span></div>
+    <div class="al r"><div><b>Staffing Gap Identified</b><p>The estimated staffing level differs from the configured department staffing requirement.</p></div><span class="chip">Review</span></div>
+    <div class="al i" style="margin-bottom:0"><div><b>Forecast Review Required</b><p>Review the latest forecast and associated planning information before operational decisions.</p></div><span class="chip">Information</span></div>
+   </div>
+   <div class="card"><h2>Operational Data Upload</h2>
+    <div class="drop"><span class="ic">⇪</span><div><b>Upload CSV File</b><small>Accepted format: CSV · Maximum file size: 10 MB</small></div></div>
+    <div class="row"><span class="btn">Select File</span><span class="btn p">Upload and Validate</span><span class="st">No recent upload</span></div>
+    <div class="vs"><div>Rows Accepted<b>—</b></div><div>Rows Rejected<b>—</b></div><div>Import Status<b>—</b></div></div>
+   </div>
+   <div class="card"><h2>Latest Forecast Run</h2>
+    <div class="fr"><div>Run ID<b>—</b></div><div>Status<b>—</b></div><div>Last Updated<b>—</b></div></div>
+    <div class="states">Possible status: <span>QUEUED</span><span>RUNNING</span><span>SUCCESS</span><span>FAILED</span></div>
+   </div>
+  </div>
+ </div>
+ <footer>Forecasts and planning flags are decision-support information. Human review is required. No automatic bed assignment or staff scheduling is performed.</footer>
+</main></div></body></html>
