@@ -2,11 +2,11 @@
 
 # CareFlow — Technical Specification Document
 
-**Team members:** Vaishnavi Koduri; Nurik Najmiddinov  
+**Team members:** Vaishnavi Koduri, Nurik Najmiddinov, Gunnar Heiert\
 **Advisor:** Dr. Yu Zhao  
-**Version:** 1.2 — Revised technical baseline  
-**Date:** November 30, 2026  
-**Requirements baseline:** `Requirements_Document.md`, version 1.2  
+**Version:** 1.3 — Test-case traceability update\
+**Date:** December 1, 2026\
+**Requirements baseline:** `Requirements_Document.md`, version 1.1\
 **Status:** Advisor-reviewed design baseline; implementation and verification remain in progress.
 
 ## 1. Version and Change Log
@@ -17,6 +17,7 @@
 | 1.0 | Nov. 27, 2026 | Added component responsibilities, interfaces, API contracts, stack, and traceability. | CareFlow team |
 | 1.1 | Nov. 30, 2026 | Aligned traceability with revised requirements; clarified role permissions, performance status, and D1 User-entity gap. | Vaishnavi Koduri; Nurik Najmiddinov |
 | 1.2 | Nov. 30, 2026 | Condensed the specification to the assignment page limit; aligned document control and advisor review with the revised requirements baseline. | Vaishnavi Koduri; Nurik Najmiddinov |
+| 1.3 | Dec. 1, 2026 | Expanded TC-01 through TC-17 to executable case IDs and linked the test plan. Retained TC-18 through TC-23, added accuracy cross-reference, and corrected the requirements version and team roster. | Gunnar Heiert |
 
 ## 2. Architecture Summary
 
@@ -145,33 +146,33 @@ A separate message broker, microservices deployment, GPU service, dedicated hard
 
 ## 6. Traceability Matrix
 
-The matrix covers every REQ, NFR, and CON in `Requirements_Document.md` v1.2. Status values are limited to **Designed**, **In Progress**, and **Planned**. “Designed” means a design element is specified; it does not mean testing has passed. TC identifiers below are proposed Week 10 test-plan references from the current draft, not evidence of completed tests.
+The matrix covers every REQ, NFR, and CON in `Requirements_Document.md` v1.1. Status values are limited to **Designed**, **In Progress**, and **Planned**. “Designed” means a design element is specified; it does not mean testing has passed. TC identifiers reference [Test_Plan.md](Test_Plan.md). All cases are planned for CS 5002 execution.
 
 | Req ID | Description | Design Component (D0/D1/D2) | Status | Test Case |
 |---|---|---|---|---|
-| REQ-01 | Email/password authentication and server-enforced role permissions. | D0 C2/C3, I2/I3/I13; D1 C5 account storage; D2 C2/C3 role authorization. | In Progress | TC-01 |
-| REQ-02 | UTF-8 CSV upload with required fields and 10 MB maximum. | D0 C1/C2/C4, I2/I4/I5; D2 C4 upload validation. | Designed | TC-02 |
-| REQ-03 | Accepted/rejected counts, row-level errors, and whole-file missing-header rejection. | D0 C4/I5; D2 C4 validation report and EC-12–EC-20. | Designed | TC-03 |
-| REQ-04 | One-to-seven-day forecast for ALL or department scope with at least 60 valid days. | D0 C6/I8/I10/I11; D1 ForecastRun/ForecastValue and algorithm; D2 C6 lifecycle/API. | Designed | TC-04 |
-| REQ-05 | Reject insufficient-history forecast and identify affected scope. | D0 C6/I8/I11; D1 minimum-history rule; D2 C6 validation/errors. | Designed | TC-05 |
-| REQ-06 | Occupancy display and threshold capacity flags; labeled 90% default. | D0 C1/C7, I9/I12; D1 PlanningSetting/ForecastValue/PlanningFlag; D2 C7. | Designed | TC-06 |
-| REQ-07 | Required/available staff and gap; no invented ratio if missing. | D0 C7/I9/I12; D1 StaffingEstimate/PlanningSetting; D2 C7/EC-27. | Designed | TC-07 |
-| REQ-08 | Equivalent chart tables, labeled controls, accessible errors, no color-only meaning. | D0 C1/I1; D2 C1 dashboard/accessibility behavior. | Designed | TC-08 |
-| NFR-01 | Stored-data/forecast retrieval within 3 seconds under defined workload. | D0 C2/C5, I2/I7; D1 C5 indexes; D2 C2/I7 query behavior. | Planned | TC-09 |
-| NFR-02 | Seven-day forecast within 120 seconds under defined workload. | D0 C6/I8/I10/I11; D1 C6 algorithm; D2 C6 run lifecycle. | Planned | TC-10 |
-| NFR-03 | CSV validation report within 30 seconds for defined sample. | D0 C4/I5/I6; D2 C4 validation pipeline. | Planned | TC-11 |
-| NFR-04 | HTTPS, signed JWT within 60 minutes, server-side authorization. | D0 C2/C3, I2/I3/I13; D2 C2/C3 authentication and authorization. | Designed | TC-12 |
-| NFR-05 | Keyboard-only operation of all primary dashboard tasks. | D0 C1/I1 accessibility intent; D2 C1 dashboard interaction design. | In Progress | TC-13 |
-| NFR-06 | Preserve previous successful forecast; never publish failed/incomplete run as successful. | D0 C6/I8/I10/I11; D1 ForecastRun; D2 C6 state machine/failure flow. | Designed | TC-14 |
-| NFR-07 | Relational keys, uniqueness, and atomic transactional imports. | D0 C4/C5, I6/I7; D1 ERD/constraints/transactions; D2 C4/C5/EC-16–EC-20. | Designed | TC-15 |
-| NFR-08 | No patient-identifiable data in initial implementation. | D0 C4/C5; D1 department-level schema; D2 C4/C5 data model/logging exclusions. | Designed | TC-16 |
-| NFR-09 | Containerized deployment to Azure for Students. | D0 deployment boundary; D1 stack; D2 deployment/configuration assumptions. | Planned | TC-17 |
+| REQ-01 | Email/password authentication and server-enforced role permissions. | D0 C2/C3, I2/I3/I13; D1 C5 account storage; D2 C2/C3 role authorization. | In Progress | TC-01A, TC-01B, TC-01C |
+| REQ-02 | UTF-8 CSV upload with required fields and 10 MB maximum. | D0 C1/C2/C4, I2/I4/I5; D2 C4 upload validation. | Designed | TC-02A, TC-02B, TC-02C |
+| REQ-03 | Accepted/rejected counts, row-level errors, and whole-file missing-header rejection. | D0 C4/I5; D2 C4 validation report and EC-12–EC-20. | Designed | TC-03A, TC-03B, TC-03C |
+| REQ-04 | One-to-seven-day forecast for ALL or department scope with at least 60 valid days. | D0 C6/I8/I10/I11; D1 ForecastRun/ForecastValue and algorithm; D2 C6 lifecycle/API. | Designed | TC-04A, TC-04B, TC-04C, TC-04D |
+| REQ-05 | Reject insufficient-history forecast and identify affected scope. | D0 C6/I8/I11; D1 minimum-history rule; D2 C6 validation/errors. | Designed | TC-05A, TC-05B, TC-05C |
+| REQ-06 | Occupancy display and threshold capacity flags; labeled 90% default. | D0 C1/C7, I9/I12; D1 PlanningSetting/ForecastValue/PlanningFlag; D2 C7. | Designed | TC-06A, TC-06B, TC-06C |
+| REQ-07 | Required/available staff and gap; no invented ratio if missing. | D0 C7/I9/I12; D1 StaffingEstimate/PlanningSetting; D2 C7/EC-27. | Designed | TC-07A, TC-07B, TC-07C |
+| REQ-08 | Equivalent chart tables, labeled controls, accessible errors, no color-only meaning. | D0 C1/I1; D2 C1 dashboard/accessibility behavior. | Designed | TC-08A, TC-08B, TC-08C |
+| NFR-01 | Stored-data/forecast retrieval within 3 seconds under defined workload. | D0 C2/C5, I2/I7; D1 C5 indexes; D2 C2/I7 query behavior. | Planned | TC-09A, TC-09B, TC-09C |
+| NFR-02 | Seven-day forecast within 120 seconds under defined workload. | D0 C6/I8/I10/I11; D1 C6 algorithm; D2 C6 run lifecycle. | Planned | TC-10A, TC-10B, TC-10C |
+| NFR-03 | CSV validation report within 30 seconds for defined sample. | D0 C4/I5/I6; D2 C4 validation pipeline. | Planned | TC-11A, TC-11B, TC-11C |
+| NFR-04 | HTTPS, signed JWT within 60 minutes, server-side authorization. | D0 C2/C3, I2/I3/I13; D2 C2/C3 authentication and authorization. | Designed | TC-12A, TC-12B, TC-12C |
+| NFR-05 | Keyboard-only operation of all primary dashboard tasks. | D0 C1/I1 accessibility intent; D2 C1 dashboard interaction design. | In Progress | TC-13A, TC-13B, TC-13C |
+| NFR-06 | Preserve previous successful forecast; never publish failed/incomplete run as successful. | D0 C6/I8/I10/I11; D1 ForecastRun; D2 C6 state machine/failure flow. | Designed | TC-14A, TC-14B, TC-14C |
+| NFR-07 | Relational keys, uniqueness, and atomic transactional imports. | D0 C4/C5, I6/I7; D1 ERD/constraints/transactions; D2 C4/C5/EC-16–EC-20. | Designed | TC-15A, TC-15B, TC-15C |
+| NFR-08 | No patient-identifiable data in initial implementation. | D0 C4/C5; D1 department-level schema; D2 C4/C5 data model/logging exclusions. | Designed | TC-16A, TC-16B, TC-16C |
+| NFR-09 | Containerized deployment to Azure for Students. | D0 deployment boundary; D1 stack; D2 deployment/configuration assumptions. | Planned | TC-17A, TC-17B, TC-17C |
 | CON-01 | Limited budget; open-source stack and Azure for Students credit. | D0 architecture rationale; D1 stack/deployment; D2 deployment configuration. | Designed | TC-18 |
 | CON-02 | Restricted real data requires approval/training/agreement. | D0 data-flow boundary; D1 synthetic dataset; D2 ingestion/data model. | Designed | TC-19 |
 | CON-03 | Synthetic aggregated data only; no patient identifiers. | D0 C4/C5; D1 relational schema; D2 C4/C5 data contract. | Designed | TC-20 |
-| CON-04 | HTTPS and authenticated RBAC for protected functionality. | D0 C1/C2/C3, I1/I2/I3; D2 C2/C3 authorization. | Designed | TC-21 |
+| CON-04 | HTTPS and authenticated RBAC for protected functionality. | D0 C1/C2/C3, I1/I2/I3; D2 C2/C3 authorization. | Designed | TC-12A, TC-12B, TC-12C, TC-21 |
 | CON-05 | Credentials in GitHub Actions secrets; database firewall restricted to backend address. | D0 deployment/security boundary; D1 Azure/deployment stack; D2 environment configuration. | In Progress | TC-22 |
-| CON-06 | Forecast error compared with baseline; staffing alerts require human review. | D0 C6/C7; D1 model evaluation/planning; D2 C7 informational alerts. | In Progress | TC-23 |
+| CON-06 | Forecast error compared with baseline; staffing alerts require human review. | D0 C6/C7; D1 model evaluation/planning; D2 C7 informational alerts. | In Progress | TC-04D, TC-23 |
 
 **Traceability completeness:** All 23 requirement/constraint IDs have a named D0/D1/D2 design reference; no row is left blank or marked ORPHANED.
 
