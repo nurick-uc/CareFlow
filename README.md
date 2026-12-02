@@ -33,7 +33,7 @@ See [Project-Description.md](Project-Description.md) for details.
 | [Requirements_Document.md](Requirements_Document.md) | Assignment 9: functional and non-functional requirements, MoSCoW priorities, constraints |
 | [Technical_Specification.md](Technical_Specification.md) | Assignment 9: architecture, interfaces, API, technology stack, traceability matrix |
 | [Tasklist.md](Tasklist.md) | Assignment 8: task list with one owner per task |
-| [Test_Plan.md](Test_Plan.md) | Assignment 10: test and validation plan, test cases, success criteria, definition of done |
+| [Test_Plan.md](Test_Plan.md) | Test and validation plan for the Assignment 10 Final Design Report |
 | [Planning/](Planning/) | Assignment 8: milestones, timeline, effort matrix, risk register, Gantt chart |
 | [Ethics_Statement.md](Ethics_Statement.md) | Assignment 11: privacy, security, licensing, attribution, and AI-use disclosure |
 | [NOTICE.md](NOTICE.md) | Third-party licenses and attribution |
@@ -68,3 +68,7 @@ React + TypeScript · Python + FastAPI · PostgreSQL · scikit-learn / XGBoost �
 - [Ethics_Statement.md](Ethics_Statement.md): privacy summary, security summary, licensing summary, attribution list, and AI-use disclosure.
 - [NOTICE.md](NOTICE.md): every third-party library, dataset, and asset with its license and source.
 - CareFlow is released under the [MIT License](LICENSE). It uses only synthetic, aggregated, department-level data and stores no patient information.
+
+## Appendix
+
+- [Test_Plan.md](Test_Plan.md) provides the Final Design Report test plan. Its case IDs map to the [Week 9 traceability matrix](Technical_Specification.md#6-traceability-matrix).
