@@ -48,7 +48,7 @@ See [Project-Description.md](Project-Description.md) for details.
 |---|---|
 | D0: high-level design (Assignment 5) | `D0_High_Level_Design` (.md, .pdf), `D0_Block_Diagram`, `D0_Data_Flow` (.drawio + .png) |
 | D1: detailed design, part 1 (Assignment 6) | `D1_Detailed_Design` (.docx, .pdf), `D1_ERD` (.drawio, .png, .pdf) |
-| D2: detailed design, part 2 (Assignment 7) | `Figure1_System_Architecture`, `Figure2_Dashboard_Mockup`, `Figure3_Authentication_RBAC_Flow`, `Figure4_CSV_Ingestion_Error_Flow`, `Figure5_ForecastRun_State_Machine`, `Figure6_Component_Interaction_Data_Ownership` (.png + .drawio; dashboard as .html); `D2_Detailed_Design` and `Peer_Review_Notes.md` (to be added) |
+| D2: detailed design, part 2 (Assignment 7) | `Figure1_System_Architecture`, `Figure2_Dashboard_Mockup`, `Figure3_Authentication_RBAC_Flow`, `Figure4_CSV_Ingestion_Error_Flow`, `Figure5_ForecastRun_State_Machine`, `D2_Detailed_Design` and `Peer_Review_Notes.md` (to be added) |
 
 ### Planning
 
