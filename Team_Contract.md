@@ -1,6 +1,6 @@
 # Team Contract — CareFlow
 
-**Version:** 1.0 (team-signed; approved by advisor Dr. Yu Zhao on 11/10/2026)\
+**Version:** 1.1\
 **Course:** CS5001 Senior Design I, University of Cincinnati\
 **Project:** CareFlow — AI-Powered Hospital Operations and Resource Planning Platform\
 **Advisor:** Dr. Yu Zhao
@@ -10,20 +10,22 @@
 | Name | Major | Email | Phone |
 |---|---|---|---|
 | Nurik Najmiddinov | Computer Science | najmidnn@mail.uc.edu | (513) 888-4522 |
-| Vaish Koduri | Computer Science | kodurivi@mail.uc.edu | (513) 968-2888 |
+| Vaishnavi Koduri | Computer Science | kodurivi@mail.uc.edu | (513) 968-2888 |
+| Gunnar Heiert | Computer Science | heiertgr@mail.uc.edu | (513) 473-7237 |
 
 ## 2. Functional Roles
 
 | Role | Holder | Responsibility | Fixed / Rotating |
 |---|---|---|---|
 | Coordinator | Nurik Najmiddinov | Tracks deadlines, runs meetings and sets the agenda, keeps the team aligned with course requirements | Fixed |
-| Lead Developer / Architect | Vaish Koduri | Owns technical direction and key design decisions; brings hospital domain knowledge to requirements and design | Fixed |
+| Lead Developer / Architect | Vaishnavi Koduri | Owns technical direction and key design decisions; brings hospital domain knowledge to requirements and design | Fixed |
 | Documentation Owner | Nurik Najmiddinov | Maintains the repository, design report, notebook consistency, and submission formatting | Rotating each semester |
-| QA / Test Owner | Vaish Koduri | Owns test planning and validation of features and forecasts against requirements | Rotating each semester |
+| QA / Test Owner | Vaishnavi Koduri | Owns test planning and validation of features and forecasts against requirements | Rotating each semester |
+| Testing and DevOps | Gunnar Heiert | Owns system integration, role-access and performance testing, GitHub Actions CI, Docker packaging, and Azure staging. | Per project task list |
 
-Roles clarify accountability; both members still contribute to design, coding, and documentation.
+Vaishnavi owns the QA plan and coordinates release sign-off. Gunnar runs integration tests across interfaces I1–I13, collects timing and access-control results, and provides the evidence for QA review. He also owns the Authentication and Planning & Alerts modules and the user guide, deployment guide, and final design report tasks. Nurik coordinates documentation and submission formatting. All three members contribute to design, implementation, and review.
 
-**Division of course assignments:** Assignment 1 is individual. For the remaining assignments, Nurik completes the odd-numbered assignments and Vaish completes the even-numbered ones. The responsible member shares a draft at least 24 hours before the deadline so the other member can review it and submit their own copy where required. When two assignments are connected, the member doing the first part finishes it early and tells the other member when it is in progress.
+**Division of course assignments:** Assignment 1 is individual. For group assignments, the team records an owner for each deliverable in the project task list. The owner shares a draft at least 24 hours before the deadline so teammates can review it and submit their own copies when required. For linked assignments, the owner of the first deliverable provides progress updates and shares the materials needed for the next.
 
 ## 3. Communication
 
@@ -35,7 +37,7 @@ Roles clarify accountability; both members still contribute to design, coding, a
 
 - **Response time:** within 24 hours on weekdays, and within 48 hours on weekends.
 - **Urgent** means anything affecting a deadline within 48 hours, a missed meeting, or a blocked teammate; urgent messages are answered the same day.
-- A member who expects to miss a deadline or meeting tells the other member as early as possible, and at least 24 hours in advance when it is foreseeable.
+- A member who expects to miss a deadline or meeting tells their teammates as early as possible, and at least 24 hours in advance when it is foreseeable.
 
 ## 4. Meeting Cadence
 
@@ -46,14 +48,14 @@ Roles clarify accountability; both members still contribute to design, coding, a
 
 ## 5. Decision-Making Process
 
-1. **Propose:** either member raises an option with a brief rationale.
+1. **Propose:** any member raises an option with a brief rationale.
 2. **Discuss:** the team weighs the trade-offs together (cost, accuracy, time, data constraints), with advisor input if needed.
-3. **Decide:** the team reaches consensus. **Tiebreaker:** because the team has two members, a split decision is taken to Dr. Zhao at the next advisor meeting, and the team follows his recommendation. If a decision cannot wait, the role holder for that area decides (Lead Developer for technical decisions, Coordinator for schedule and process decisions).
+3. **Decide:** the team reaches consensus. **Tiebreaker:** if the team cannot reach consensus, the question goes to Dr. Zhao at the next advisor meeting, and the team follows his recommendation. If a decision cannot wait, the role holder for that area decides (Lead Developer for technical decisions, Coordinator for schedule and process decisions).
 4. **Document:** the decision and its reasoning are recorded in the design notebook and the repository.
 
 ## 6. Conflict-Resolution Plan
 
-1. **Address it directly:** the two members talk it through privately and promptly.
+1. **Address it directly:** the members involved talk it through privately and promptly.
 2. **Bring it to the team meeting:** if unresolved, it goes on the agenda for the next Friday meeting with a proposed solution.
 3. **Escalate to the advisor:** if still unresolved, the team asks Dr. Zhao to mediate or clarify direction.
 4. **Involve the instructor:** as a last resort, the team contacts the course instructor.
@@ -68,11 +70,12 @@ Repeatedly missing the agreed response window or deadlines is handled through th
 
 ## 8. Signatures
 
-By signing, each member agrees to follow this contract for the full two-semester project.
+By signing below, each team member agrees to follow this contract for the full two-semester project.
 
 | Name | Signature | Date |
 |---|---|---|
-| Nurik Najmiddinov | /s/ Nurik Najmiddinov | 11/10/2026 |
-| Vaish Koduri | /s/ Vaish Koduri (approved in writing) | 11/10/2026 |
+| Nurik Najmiddinov | | |
+| Vaishnavi Koduri | | |
+| Gunnar Heiert | /s/ Gunnar Heiert | 12/11/2026 |
 
-**Advisor approval:** Approved and signed by Dr. Yu Zhao, 11/10/2026 (signed PDF submitted on Canvas)
+Dr. Yu Zhao approved this team contract by email on December 8, 2026.
