@@ -40,15 +40,15 @@ The system has **7 components we build** (C1–C7) and **3 external dependencies
 |---|---|---|---|---|---|---|
 | C1 | Web Dashboard | Presents forecasts, occupancy, staffing estimates, and upload results to users in an accessible browser interface. | I1, I4, I2 (responses) | I1 (views), I2 (requests) | Vaishnavi Koduri | US-01–05 |
 | C2 | Backend API | Receives every request from the dashboard, checks access, and returns results as JSON. | I2, I3, I5, I7, I11 (results) | I2 (responses), I3, I5, I7, I11 | Vaishnavi Koduri | US-01–04 |
-| C3 | Auth Module | Verifies each user's identity and role before any data is returned. | I3, I13 (user rows) | I3 (user, role), I13 | Nurik Najmiddinov | US-01–04 (UC-01 preconditions) |
+| C3 | Auth Module | Verifies each user's identity and role before any data is returned. | I3, I13 (user rows) | I3 (user, role), I13 | Gunnar Heiert | US-01–04 (UC-01 preconditions) |
 | C4 | Data Ingestion | Validates uploaded operations files and reports every rejected row. | I5 | I5 (validation report), I6, I10 | Nurik Najmiddinov | US-04 |
 | C5 | Operations Database | Stores history, forecasts, staffing estimates, flags, settings, and user accounts. | I6, I7, I8, I9, I13 | I7, I8, I9, I13 (rows) | Nurik Najmiddinov | US-01–04 |
 | C6 | Forecasting Service | Produces 7-day admission and bed occupancy forecasts, per department and hospital-wide. | I8 (history), I10, I11 | I8 (forecast rows), I11 (status), I12 | Nurik Najmiddinov | US-01, US-02 |
-| C7 | Planning & Alerts | Compares forecasts with capacity settings and staffing ratios to flag capacity and staffing gaps. | I9 (forecasts, settings), I12 | I9 (flags, staffing estimates) | Vaishnavi Koduri | US-02, US-03 |
+| C7 | Planning & Alerts | Compares forecasts with capacity settings and staffing ratios to flag capacity and staffing gaps. | I9 (forecasts, settings), I12 | I9 (flags, staffing estimates) | Gunnar Heiert | US-02, US-03 |
 
 Every user story maps to at least one component, and every component maps to at least one user story. US-05 (screen-reader access) is met in C1: every chart has a labeled data-table equivalent, headings and form fields are labeled, and nothing is shown by color alone.
 
-*Deployment (Docker, Azure, CI/CD) is infrastructure rather than a runtime component; Nurik owns it per the team contract.*
+*Gunnar Heiert owns deployment (Docker, Azure, and CI/CD) and integrated system testing, including role-access and timing tests.*
 
 ## 4. Interface Specification Table
 
