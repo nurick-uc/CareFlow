@@ -1,33 +1,28 @@
-# CareFlow | Advisor feedback
+# CareFlow advisor feedback
 
-Nurik Najmiddinov · Vaishnavi Koduri · Gunnar Heiert  
-University of Cincinnati · CS 5001 · Fall 2026
+**CS 5001 Senior Design I, University of Cincinnati, Fall 2026**  
+Nurik Najmiddinov, Vaishnavi Koduri and Gunnar Heiert
 
 ## 1. Meeting record
 
-**Design correspondence.** Vaishnavi requested a written review of the attached Detailed System Design (D2). Dr. Yu Zhao agreed and requested the semester evaluation form. Nurik sent the form and said the slides would follow before the December 10 presentation to Dr. Zhan. Gunnar was copied. The exchange was asynchronous. The email excerpt gives no timestamps or meeting duration.
-
-**Presentation review.** The candidate is the December 4 CareFlow Fall Design Draft, file `CareFlow_Fall_Design_Draft.pptx`. The slide review date, duration, participants, format and version actually reviewed remain to be confirmed.
+**Advisor:** Dr. Yu Zhao  
+**Review date and duration:** Pending team confirmation.  
+**Participants and format:** Teammates relayed Dr. Zhao’s assessment. The team still needs to confirm who participated and how the review took place.  
+**Version:** CareFlow fall presentation draft. The exact revision Dr. Zhao saw remains unconfirmed. The submission includes the team’s subsequent recording plan.
 
 ## 2. Feedback log
 
-Dr. Zhao signed the CS5001 Fall Advisor Feedback Rubric on December 3, 2026. He rated **Fall Design Report Content** and **Project complexity** exemplary, and **Design Report Presentation** and **Creativity and innovation** very good. The “Other comments” field is blank. No slide-specific revision was requested in the material available.
-
-| Slides | Advisor comment | Team response and reason | Change made | Owner | Status |
+| Slides affected | Advisor feedback | Team response | Change made | Owner | Status |
 |---|---|---|---|---|---|
-| Pending review | Awaiting slide-specific feedback | Pending | — | — | Open |
+| Entire draft | Teammates reported that Dr. Zhao thought the deck looked good. | Accepted. He requested no specific edits. | Kept the topic order and demo sequence. | Nurik Najmiddinov | Closed |
 
 ## 3. Summary of changes
 
-The December 4 draft places the abstract on slide 3 and highlights its key terms. Slide 7 distinguishes the 58 planned tests from completed results, slide 8 identifies fall deliverables, and slide 10 uses the planned Expo fixtures. These are team draft edits. The feedback record now includes the signed semester ratings and the email commitment to send the deck for review.
+The team shortened the abstract on slide 3 and kept the full text on backup slide 20. Slide 9 now cites the Assignment 6 effort matrix for the 336-hour estimate. Slides 8 and 18 explain how the three presenters will combine their recordings into one MP4. The team made these edits during submission preparation.
 
 ## 4. Open items
 
-Proposed owners and target dates ahead of the December 10 presentation.
-
-| Target | Owner | Action |
+| Target date | Owner | Action |
 |---|---|---|
-| Dec 7 | Nurik | Send the deck and record the exact commit shared. |
-| Dec 8 | Team | Capture review details and log each comment with a response and owner. |
-| Dec 9 | Vaishnavi | Verify the agreed edits and summarize the changes. |
-| Dec 9 | Gunnar | Export both PDFs and verify the repository copies before submission. |
+| December 12, 2026 | Nurik Najmiddinov | Confirm the review date, duration, participants and format with the team. Match the shared deck to its GitHub commit if available. |
+| December 12, 2026 | Gunnar Heiert | Check a short recording from each presenter for clear audio and readable slides before combining the segments. |
