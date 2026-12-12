@@ -5,24 +5,24 @@ Nurik Najmiddinov, Vaishnavi Koduri and Gunnar Heiert
 
 ## 1. Meeting record
 
-**Advisor:** Dr. Yu Zhao  
-**Review date and duration:** Pending team confirmation.  
-**Participants and format:** Teammates relayed Dr. Zhao’s assessment. The team still needs to confirm who participated and how the review took place.  
-**Version reviewed:** Dr. Zhao reviewed CareFlow_Presentation_Draft.pptx, the original 19-slide deck.
+**Review date:** Wednesday, December 9, 2026  
+**Version reviewed:** CareFlow_Presentation_Draft.pptx (original 19-slide deck)  
+**Review and discussion:** Dr. Yu Zhao reviewed the slides. The CareFlow team then discussed the presentation and his feedback.  
+**Duration and meeting format:** Pending confirmation.
 
 ## 2. Feedback log
 
 | Slides affected | Advisor feedback | Team response | Change made | Owner | Status |
 |---|---|---|---|---|---|
-| Entire draft | Teammates reported that Dr. Zhao thought the deck looked good. | Accepted. He requested no specific edits. | Kept the topic order and demo sequence. | Nurik Najmiddinov | Closed |
+| Entire draft | Teammates reported that Dr. Zhao thought the deck looked good. | Accepted. Dr. Zhao requested no revisions. | No changes based on advisor feedback. | Nurik Najmiddinov | Closed |
 
 ## 3. Summary of changes
 
-The abstract was summarized on slide 3 and the full abstract was moved to backup slide 20. Slide 9 now cites the Assignment 6 effort matrix for the 336-hour estimate. Slides 8 and 18 detail how the team will combine three separately recorded segments into one MP4, a format the team chose after Dr. Zhao reviewed the slides.
+Dr. Zhao reviewed the draft presentation and expressed satisfaction with its content and organization. No revisions were requested following his review. The team subsequently finalized its recording plan, agreeing to record individual presentation segments and combine them into a single MP4 file.
 
 ## 4. Open items
 
 | Target date | Owner | Action |
 |---|---|---|
-| December 12, 2026 | Nurik Najmiddinov | Confirm the review date, duration, participants and format with the team. |
+| December 12, 2026 | Nurik Najmiddinov | Confirm the review duration, meeting format and attendance. |
 | December 12, 2026 | Gunnar Heiert | Check a short recording from each presenter for clear audio and readable slides before combining the segments. |
