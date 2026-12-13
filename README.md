@@ -42,6 +42,8 @@ CareFlow is a web-based hospital operations planning platform that uses historic
 
 # 2. Project Description
 
+[Project description](Project-Description.md) · [Team contract](Team_Contract.md)
+
 ## 2.1 Problem Statement
 
 Hospitals must continuously manage patient admissions, discharges, bed occupancy, staffing levels, and departmental capacity. These operational factors change over time, and unexpected increases in patient demand can create capacity and staffing shortages.
@@ -128,6 +130,8 @@ The architecture uses a modular monolithic backend rather than independently dep
 
 # 3. User Stories and Design Diagrams
 
+[User stories, use cases and acceptance criteria](User_Stories.md) · [Consolidated design packet](Design_Diagrams/Design%20Documentation.pdf)
+
 ## 3.1 Stakeholders and User Stories
 
 CareFlow's requirements originate from five user stories identified during stakeholder analysis.
@@ -188,9 +192,19 @@ The design identifies thirteen interfaces, I1 through I13, which define how info
 
 The D0 design includes the system block diagram and data flow diagram.
 
+[D0 report](Design_Diagrams/D0_High_Level_Design.pdf) · [Source](Design_Diagrams/D0_High_Level_Design.md)
+
+![D0 block diagram](Design_Diagrams/D0_Block_Diagram.png)
+
+![D0 data flow](Design_Diagrams/D0_Data_Flow.png)
+
 The complete D0 design documentation and editable diagram files are included in the [CareFlow Design Diagrams directory](https://github.com/nurick-uc/CareFlow/tree/main/Design_Diagrams).
 
 ## 3.4 Design D1: Detailed Database, Forecasting, and Planning Design
+
+[D1 report](Design_Diagrams/D1_Detailed_Design.pdf) · [Editable design](Design_Diagrams/D1_Detailed_Design.docx)
+
+![D1 relational model](Design_Diagrams/D1_ERD_1.png)
 
 D1 provides detailed designs for C5, C6, and C7.
 
@@ -247,17 +261,25 @@ The detailed D1 design document is available in the [CareFlow Design Diagrams di
 
 ## 3.5 Design D2: Detailed Dashboard, API, Authentication, and Ingestion Design
 
+[D2 report](Design_Diagrams/D2_Detailed_Design.pdf) · [D2 source](Design_Diagrams/D2_Detailed_Design.md) · [Peer review actions](Design_Diagrams/Peer_Review_Notes.md)
+
 D2 completes the remaining four components: C1, C2, C3, and C4. It also defines supporting authorization, configuration, logging, notification, and error-handling behavior.
 
 ### Figure 1: Overall System Architecture
+
+![Figure 1: Overall System Architecture](Design_Diagrams/D2_Figure1_System_Architecture.png)
 
 The architecture illustrates the relationships between all seven components and their interfaces. It shows how the dashboard communicates with the backend and how the backend coordinates authentication, ingestion, database operations, forecasting, and planning.
 
 ### Figure 2: Dashboard Mockup
 
+![Figure 2: Dashboard Mockup](Design_Diagrams/D2_Figure2_Dashboard_Mockup.png)
+
 The dashboard mockup presents operational summary indicators, seven-day forecasts, department comparisons, planning alerts, and CSV upload results. Charts are accompanied by accessible data-table alternatives. Values shown in the mockup are synthetic demonstration values.
 
 ### Figure 3: Authentication and Role-Based Access Control
+
+![Figure 3: Authentication and Role-Based Access Control](Design_Diagrams/D2_Figure3_Authentication_RBAC_Flow.png)
 
 The authentication design describes how users submit credentials, how C3 verifies account information through C5, and how JWTs are issued and validated.
 
@@ -265,9 +287,13 @@ The system supports four roles: Administrator, Bed Manager, Charge Nurse, and Da
 
 ### Figure 4: CSV Ingestion and Error Handling
 
+![Figure 4: CSV Ingestion and Error Handling](Design_Diagrams/D2_Figure4_CSV_Ingestion_Error_Flow.png)
+
 The ingestion design describes how uploaded CSV files are received, validated, and processed. It also defines how invalid records and file-level errors are handled and reported.
 
 ### Figure 5: ForecastRun State Machine
+
+![Figure 5: ForecastRun State Machine](Design_Diagrams/D2_Figure5_ForecastRun_State_Machine.png)
 
 The state machine defines the lifecycle of a forecasting request through QUEUED, RUNNING, SUCCESS, and FAILED. It ensures that failed or incomplete forecasts are not presented as successful results and that previous successful forecasts remain available.
 
@@ -344,6 +370,8 @@ The current design documents provide mappings between requirements, design compo
 ---
 
 # 4. Project Tasks and Timeline
+
+[Task list](Tasklist.md) · [Milestones and risks](Planning/Plan.md) · [Schedule](Planning/Gantt.png) · [Timeline](Planning/timeline.csv) · [Effort matrix](Planning/effort_matrix.csv)
 
 CareFlow's work was organized into two major phases: the initial system design completed during CS 5001 and the planned implementation and verification phase for CS 5002.
 
@@ -441,6 +469,8 @@ The complete task allocation, milestone schedule, Gantt chart, work breakdown st
 
 # 5. ABET Concerns Essay
 
+[Constraints essay](Constraints_Essay.md) · [Ethics statement](Ethics_Statement.md) · [Attribution](NOTICE.md)
+
 CareFlow incorporates engineering considerations involving economic feasibility, legal responsibilities, security, ethics, accessibility, and the potential impact of technology on society.
 
 ## 5.1 Economic Considerations
@@ -533,6 +563,10 @@ The team also used AI assistance during preparation of project documentation. AI
 
 # 6. PPT Slideshow
 
+[Final slides](Presentation/CareFlow_Presentation_Final.pptx) · [Recording](Presentation/CareFlow_Presentation_Final.mp4) · [Run sheet and rehearsal log](Presentation/Run_Sheet.md) · [Panel questions](Presentation/Anticipated_Questions.md)
+
+[Reviewed deck](Presentation/CareFlow_Presentation_Draft.pptx) · [Revised draft](Presentation/CareFlow_Fall_Design_Draft.pptx) · [Draft PDF](Presentation/CareFlow_Fall_Design_Draft.pdf) · [Advisor feedback](Presentation/Advisor_Feedback.md) · [Team review update](Presentation/Design_Review_Update.md) · [Review PDF](Presentation/Design_Review_Update.pdf)
+
 The CareFlow project presentation communicates the project's problem, proposed solution, target users, system requirements, architecture, and implementation plan.
 
 The presentation covers:
@@ -566,9 +600,19 @@ If I could change something about the semester, I would establish more frequent 
 
 The part of the design I am least certain about is the accuracy and reliability of the forecasting and staffing estimates across different hospital departments. Synthetic data allows us to develop and test the application, but it cannot fully represent the complexity of actual hospital operations. The next phase should focus on evaluating the forecasting models against baseline methods, validating the planning assumptions, and obtaining feedback on the usefulness of the dashboard. Overall, this project has strengthened my technical documentation, system design, problem-solving, and teamwork skills while giving me a better understanding of how computer science can address practical healthcare challenges.
 
+## Gunnar Heiert
+
+I joined CareFlow on November 17 and took responsibility for the test plan. Early on, I was slow to respond to some team messages. By the end of the semester, I was following up more consistently and letting my teammates know what I could take on. When we needed a recording, I offered to combine everyone’s clips and recorded a complete version so we had one ready.
+
+I’m proud that I recommended using our GitHub repository more consistently for shared documents. When I was writing tests, I needed to know which version of the requirements everyone was working from. Keeping the test plan, slides and recording together gave us a common place to check the latest files. Next semester, I’d start each task by posting the document link, owner and review date in a GitHub issue.
+
+The part of the design I’m least certain about is whether our forecast can beat a simple estimate based on the same weekday last week. I plan to compare both approaches over eight weeks of synthetic data and check each department separately. That way, a poor result for the ICU won’t get lost in the hospital-wide average.
+
 ---
 
 # 8. Professional Biographies
+
+[Vaishnavi Koduri](Bio_Vaish_Koduri.md) · [Nurik Najmiddinov](Bio_Nurik_Najmiddinov.md) · [Gunnar Heiert](Bio_Gunnar_Heiert.md)
 
 The following professional biographies describe the academic backgrounds, experience, and technical interests of the CareFlow team members.
 
@@ -667,6 +711,8 @@ The repository's commit history provides additional evidence of the progression 
 
 ## 10.3 Team Meetings and Coordination
 
+Dr. Zhao reviewed the presentation on December 3 and 9. Vaishnavi and Nurik practiced on December 9. The team rehearsed for 30 minutes on December 10, including an 8:05 timed run. The [rehearsal log](Presentation/Run_Sheet.md) records attendance and individual speaking times.
+
 The Team Contract establishes a weekly Friday team meeting on Zoom and advisor meetings with Dr. Yu Zhao at least once every two weeks. These meetings were intended to review progress, discuss blockers, assign responsibilities, and validate technical direction.
 
 The team's coordination process included dividing work by deliverable and component ownership, communicating about task preferences, following up on assignment progress, and reviewing dependencies between related documents.
@@ -676,6 +722,12 @@ Gunnar Heiert joined the team on November 17, 2026, at the advisor's request. Hi
 The repository contains the Team Contract and planning records. It does not contain a dated collection of meeting minutes.
 
 ## 10.4 Design Notebook and Individual Effort
+
+| Member | Fall hours | Evidence |
+|---|---|---|
+| Vaishnavi Koduri | 60 | [Design notebook](notebooks/vaish_notebook.md) |
+| Gunnar Heiert | 50 | [Reconstructed notebook](notebooks/heiert_notebook.md) |
+| Nurik Najmiddinov | Pending | [Test plan merge](https://github.com/nurick-uc/CareFlow/pull/1) and rehearsal log. Individual notebook and reflection unavailable. |
 
 The individual design notebook records each student's individual contributions and project effort. The notebooks are reconstructed from available project artifacts, assignment milestones, repository history, and documented project discussions.
 
@@ -712,6 +764,8 @@ The Technical Specification records several remaining design-alignment considera
 These items distinguish the completed design baseline from the implementation and verification work planned for the following semester.
 
 ## 10.6 Final Project Documentation
+
+[December 12 team report](CareFlow_Design_Report.pdf)
 
 The CareFlow repository contains the project description, user stories, D0, D1, and D2 design artifacts, requirements document, technical specification, test plan, ethics statement, planning documents, team contract, and professional biographies.
 
